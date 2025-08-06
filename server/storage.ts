@@ -67,7 +67,7 @@ export class MemStorage implements IStorage {
     );
   }
 
-  async getNearbyHospitals(lat: number, lng: number, limit: number = 10): Promise<Hospital[]> {
+  async getNearbyHospitals(lat: number, lng: number, limit: number = 5): Promise<Hospital[]> {
     const hospitalsWithDistance = Array.from(this.hospitals.values())
       .map((hospital) => ({
         ...hospital,

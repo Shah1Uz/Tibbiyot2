@@ -1,4 +1,4 @@
-import { Hospital, Moon, Sun } from "lucide-react";
+import { Hospital, Moon, Sun, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/hooks/use-language";
 import { useTheme } from "@/hooks/use-theme";
@@ -7,11 +7,15 @@ const languageFlags = { en: '🇬🇧', ru: '🇷🇺', uz: '🇺🇿' };
 const languageCodes = { en: 'EN', ru: 'RU', uz: 'UZ' };
 
 export function Header() {
-  const { language, t } = useLanguage();
+  const { language, t, setIsLanguageModalOpen } = useLanguage();
   const { theme, setTheme, isDark } = useTheme();
 
   const toggleTheme = () => {
     setTheme(isDark ? 'light' : 'dark');
+  };
+
+  const openLanguageModal = () => {
+    setIsLanguageModalOpen(true);
   };
 
   return (
@@ -26,13 +30,19 @@ export function Header() {
           </div>
           
           <div className="flex items-center space-x-4">
-            {/* Language Indicator */}
-            <div className="flex items-center space-x-2 bg-gray-100 dark:bg-dark-300 px-3 py-1.5 rounded-lg">
+            {/* Language Selector */}
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={openLanguageModal}
+              className="flex items-center space-x-2 bg-gray-100 dark:bg-dark-300 hover:bg-gray-200 dark:hover:bg-dark-200 border-gray-300 dark:border-gray-600"
+            >
               <span className="text-sm">{languageFlags[language]}</span>
               <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
                 {languageCodes[language]}
               </span>
-            </div>
+              <Globe className="w-3 h-3 text-gray-500 dark:text-gray-400" />
+            </Button>
             
             {/* Dark Mode Toggle */}
             <Button

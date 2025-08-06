@@ -22,11 +22,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const schema = z.object({
         lat: z.string().transform(Number),
         lng: z.string().transform(Number),
-        limit: z.string().transform(Number).optional(),
+        limit: z.string().transform(Number).optional().default("5"),
       });
       
       const { lat, lng, limit } = schema.parse(req.query);
-      const hospitals = await storage.getNearbyHospitals(lat, lng, limit);
+      const hospitals = await storage.getNearbyHospitals(lat, lng, limit || 5);
       res.json(hospitals);
     } catch (error) {
       res.status(400).json({ message: "Invalid coordinates provided" });

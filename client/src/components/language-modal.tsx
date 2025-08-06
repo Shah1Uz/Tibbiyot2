@@ -11,14 +11,14 @@ const languages = [
 ];
 
 export function LanguageModal() {
-  const { isLanguageModalOpen, setLanguage, t } = useLanguage();
+  const { isLanguageModalOpen, setLanguage, setIsLanguageModalOpen, t } = useLanguage();
 
   const handleLanguageSelect = (lang: Language) => {
     setLanguage(lang);
   };
 
   return (
-    <Dialog open={isLanguageModalOpen} onOpenChange={() => {}}>
+    <Dialog open={isLanguageModalOpen} onOpenChange={setIsLanguageModalOpen}>
       <DialogContent className="max-w-md mx-4 p-8 backdrop-blur-sm">
         <DialogTitle className="sr-only">{t('chooseLanguage')}</DialogTitle>
         <div className="text-center mb-6">
