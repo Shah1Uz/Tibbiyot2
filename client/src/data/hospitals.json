@@ -1,0 +1,176 @@
+[
+  {
+    "id": "1",
+    "name": "Tashkent Medical Center",
+    "address": "12 Amir Temur Street, Tashkent, Uzbekistan",
+    "latitude": 41.2995,
+    "longitude": 69.2401,
+    "region": "toshkent_shahri",
+    "phone": "+998712345567",
+    "rating": 4.8,
+    "specialties": ["Emergency", "Surgery", "ICU"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1585842378054-ee2e52f94ba2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Modern medical facility with state-of-the-art equipment and experienced healthcare professionals.",
+    "isEmergency": 1
+  },
+  {
+    "id": "2",
+    "name": "Republican Clinical Hospital",
+    "address": "45 Bobur Street, Tashkent, Uzbekistan",
+    "latitude": 41.3111,
+    "longitude": 69.2797,
+    "region": "toshkent_shahri",
+    "phone": "+998712345568",
+    "rating": 4.6,
+    "specialties": ["Emergency", "Cardiology", "Trauma"],
+    "images": [
+      "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Leading public hospital with comprehensive medical services.",
+    "isEmergency": 1
+  },
+  {
+    "id": "3",
+    "name": "International Medical Center",
+    "address": "78 Mustaqillik Avenue, Tashkent, Uzbekistan",
+    "latitude": 41.2856,
+    "longitude": 69.2034,
+    "region": "toshkent_shahri",
+    "phone": "+998712345569",
+    "rating": 4.9,
+    "specialties": ["Emergency", "Oncology", "Pediatrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "International standard healthcare with multilingual staff.",
+    "isEmergency": 1
+  },
+  {
+    "id": "4",
+    "name": "Samarkand Regional Hospital",
+    "address": "23 Registan Street, Samarkand, Uzbekistan",
+    "latitude": 39.6542,
+    "longitude": 66.9597,
+    "region": "samarqand",
+    "phone": "+998662345567",
+    "rating": 4.5,
+    "specialties": ["Emergency", "General Medicine", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Regional medical center serving Samarkand and surrounding areas.",
+    "isEmergency": 1
+  },
+  {
+    "id": "5",
+    "name": "Bukhara Medical Center",
+    "address": "15 Bahauddin Naqshband Street, Bukhara, Uzbekistan",
+    "latitude": 39.7675,
+    "longitude": 64.4286,
+    "region": "buxoro",
+    "phone": "+998652345567",
+    "rating": 4.3,
+    "specialties": ["Emergency", "Internal Medicine", "Pediatrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Historic city's modern medical facility.",
+    "isEmergency": 1
+  },
+  {
+    "id": "6",
+    "name": "Andijan Regional Hospital",
+    "address": "8 Navoi Street, Andijan, Uzbekistan",
+    "latitude": 40.7821,
+    "longitude": 72.3442,
+    "region": "andijon",
+    "phone": "+998742345567",
+    "rating": 4.4,
+    "specialties": ["Emergency", "Surgery", "Obstetrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Comprehensive medical services for the Fergana Valley region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "7",
+    "name": "Fergana Medical Complex",
+    "address": "32 Al-Fergani Street, Fergana, Uzbekistan",
+    "latitude": 40.3842,
+    "longitude": 71.7840,
+    "region": "fargona",
+    "phone": "+998732345567",
+    "rating": 4.6,
+    "specialties": ["Emergency", "Cardiology", "Neurology"],
+    "images": [
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Advanced medical complex with specialized departments.",
+    "isEmergency": 1
+  },
+  {
+    "id": "8",
+    "name": "Namangan City Hospital",
+    "address": "18 Uychi Street, Namangan, Uzbekistan",
+    "latitude": 40.9983,
+    "longitude": 71.6726,
+    "region": "namangan",
+    "phone": "+998692345567",
+    "rating": 4.2,
+    "specialties": ["Emergency", "General Medicine", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Primary healthcare facility for Namangan region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "9",
+    "name": "Nukus Regional Medical Center",
+    "address": "25 Karakalpakstan Street, Nukus, Uzbekistan",
+    "latitude": 42.4531,
+    "longitude": 59.6103,
+    "region": "qoraqalpogiston",
+    "phone": "+998612345567",
+    "rating": 4.1,
+    "specialties": ["Emergency", "Internal Medicine", "Trauma"],
+    "images": [
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Medical center serving the autonomous republic of Karakalpakstan.",
+    "isEmergency": 1
+  },
+  {
+    "id": "10",
+    "name": "Navoi Mining Hospital",
+    "address": "12 Metallurgov Street, Navoi, Uzbekistan",
+    "latitude": 40.0944,
+    "longitude": 65.3792,
+    "region": "navoiy",
+    "phone": "+998622345567",
+    "rating": 4.0,
+    "specialties": ["Emergency", "Occupational Medicine", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Specialized medical facility for mining industry workers.",
+    "isEmergency": 1
+  }
+]
