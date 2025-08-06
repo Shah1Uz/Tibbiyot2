@@ -1,0 +1,92 @@
+"Build a responsive and modern web app using HTML, CSS, and JavaScript.
+
+When the user opens the app, display a language selection modal with the following options: 🇺🇿 Uzbek, 🇷🇺 Russian, 🇬🇧 English.
+
+After selecting the language, the app UI should dynamically switch to the selected language.
+
+Immediately request location access using the browser’s geolocation API.
+
+If the user denies access, show a warning message:
+➤ “You need to allow location access to view nearby hospitals.”
+
+If access is granted, get the user’s current coordinates and fetch the 10 nearest hospitals using a JSON API or mock data.
+
+Each hospital card should display:
+
+Hospital name
+
+Address
+
+Distance from the user (in km or meters)
+
+A “Navigate” button that opens directions in Google Maps
+
+Add a toggle switch to switch between:
+
+List View – vertically stacked hospital cards
+
+Map View – interactive Mapbox with pins for each hospital
+
+Clicking a pin should show a popup with hospital details and a “Navigate” link
+
+Each hospital should also include:
+
+Image gallery (carousel or lightbox)
+
+Optional video tour (if available)
+
+Support manual region selection:
+
+Provide a dropdown or selector for choosing among the 14 regions of Uzbekistan, including:
+
+Andijon
+
+Buxoro
+
+Farg‘ona
+
+Jizzax
+
+Namangan
+
+Navoiy
+
+Qashqadaryo
+
+Qoraqalpog‘iston Respublikasi
+
+Samarqand
+
+Sirdaryo
+
+Surxondaryo
+
+Toshkent viloyati
+
+Toshkent shahri
+
+Xorazm
+
+When a region is selected, display hospital list for that region.
+
+Implement dark mode support via:
+
+A user toggle switch
+
+OR system setting detection using prefers-color-scheme
+
+Show loading indicators (e.g., spinner or “Searching for hospitals near you...”) while data is being fetched.
+
+Ensure a modern, clean and responsive UI for mobile and desktop users.
+
+Localize all interface text into 3 languages: Uzbek, Russian, English depending on user selection.
+
+Use:
+
+Semantic HTML
+
+CSS3 animations
+
+Modern JavaScript best practices
+
+For development purposes, use dummy API or placeholder JSON file containing mock hospital data with coordinates."
