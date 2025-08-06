@@ -62,7 +62,7 @@ export default function Home() {
   const isLoading = hospitalsLoading || (locationLoading && !coordinates);
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-dark-100 transition-colors duration-300">
+    <div className="min-h-screen bg-background text-foreground transition-all duration-300">
       <LanguageModal />
       
       {!isLanguageModalOpen && (

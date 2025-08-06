@@ -274,5 +274,277 @@
     "status": "Open 24/7",
     "description": "Modern medical complex serving Khorezm region.",
     "isEmergency": 1
+  },
+  {
+    "id": "17",
+    "name": "Tashkent Pediatric Hospital",
+    "address": "88 Chilanzar Street, Tashkent, Uzbekistan",
+    "latitude": 41.2358,
+    "longitude": 69.1953,
+    "region": "toshkent_shahri",
+    "phone": "+998712555567",
+    "rating": 4.7,
+    "specialties": ["Pediatrics", "Emergency", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Specialized children's hospital with advanced pediatric care.",
+    "isEmergency": 1
+  },
+  {
+    "id": "18",
+    "name": "Private Medical Center AKFA",
+    "address": "1 AKFA Medline Street, Tashkent, Uzbekistan",
+    "latitude": 41.3258,
+    "longitude": 69.2853,
+    "region": "toshkent_shahri",
+    "phone": "+998712666567",
+    "rating": 4.9,
+    "specialties": ["Cardiology", "Oncology", "Surgery", "Emergency"],
+    "images": [
+      "https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Premium private medical center with international standards.",
+    "isEmergency": 1
+  },
+  {
+    "id": "19",
+    "name": "Samarkand Private Clinic",
+    "address": "45 Registan Avenue, Samarkand, Uzbekistan",
+    "latitude": 39.6442,
+    "longitude": 66.9697,
+    "region": "samarqand",
+    "phone": "+998662777567",
+    "rating": 4.6,
+    "specialties": ["General Medicine", "Cardiology", "Neurology"],
+    "images": [
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Private medical clinic offering comprehensive healthcare services.",
+    "isEmergency": 0
+  },
+  {
+    "id": "20",
+    "name": "Fergana Valley Medical Center",
+    "address": "12 Medical Street, Fergana, Uzbekistan",
+    "latitude": 40.3742,
+    "longitude": 71.7940,
+    "region": "fargona",
+    "phone": "+998732888567",
+    "rating": 4.5,
+    "specialties": ["Emergency", "Trauma", "ICU"],
+    "images": [
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Major trauma center for the Fergana Valley region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "21",
+    "name": "Bukhara Historic Medical Center",
+    "address": "7 Ancient Healers Street, Bukhara, Uzbekistan",
+    "latitude": 39.7575,
+    "longitude": 64.4186,
+    "region": "buxoro",
+    "phone": "+998652999567",
+    "rating": 4.4,
+    "specialties": ["Traditional Medicine", "General Medicine", "Emergency"],
+    "images": [
+      "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Combining traditional and modern medical practices.",
+    "isEmergency": 1
+  },
+  {
+    "id": "22",
+    "name": "Andijan Women's Hospital",
+    "address": "22 Maternity Ward Street, Andijan, Uzbekistan",
+    "latitude": 40.7721,
+    "longitude": 72.3342,
+    "region": "andijon",
+    "phone": "+998741000567",
+    "rating": 4.6,
+    "specialties": ["Obstetrics", "Gynecology", "Pediatrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1585842378054-ee2e52f94ba2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Specialized maternity and women's health hospital.",
+    "isEmergency": 1
+  },
+  {
+    "id": "23",
+    "name": "Namangan Eye Center",
+    "address": "33 Vision Street, Namangan, Uzbekistan",
+    "latitude": 40.9883,
+    "longitude": 71.6626,
+    "region": "namangan",
+    "phone": "+998691111567",
+    "rating": 4.8,
+    "specialties": ["Ophthalmology", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "8:00 AM - 6:00 PM",
+    "description": "Specialized eye care and surgery center.",
+    "isEmergency": 0
+  },
+  {
+    "id": "24",
+    "name": "Nukus Emergency Hospital",
+    "address": "10 Emergency Street, Nukus, Uzbekistan",
+    "latitude": 42.4431,
+    "longitude": 59.6003,
+    "region": "qoraqalpogiston",
+    "phone": "+998611222567",
+    "rating": 4.2,
+    "specialties": ["Emergency", "Trauma", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Primary emergency medical center for Karakalpakstan.",
+    "isEmergency": 1
+  },
+  {
+    "id": "25",
+    "name": "Navoi Industrial Medicine Center",
+    "address": "18 Industrial Zone, Navoi, Uzbekistan",
+    "latitude": 40.0844,
+    "longitude": 65.3692,
+    "region": "navoiy",
+    "phone": "+998621333567",
+    "rating": 4.1,
+    "specialties": ["Occupational Medicine", "Emergency", "General Medicine"],
+    "images": [
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Specialized in industrial and occupational health.",
+    "isEmergency": 1
+  },
+  {
+    "id": "26",
+    "name": "Jizzakh Cardiac Center",
+    "address": "7 Heart Street, Jizzakh, Uzbekistan",
+    "latitude": 40.1058,
+    "longitude": 67.8320,
+    "region": "jizzax",
+    "phone": "+998721444567",
+    "rating": 4.7,
+    "specialties": ["Cardiology", "Cardiac Surgery", "Emergency"],
+    "images": [
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Leading cardiac care center in central Uzbekistan.",
+    "isEmergency": 1
+  },
+  {
+    "id": "27",
+    "name": "Kashkadarya Cancer Center",
+    "address": "25 Oncology Street, Karshi, Uzbekistan",
+    "latitude": 38.8506,
+    "longitude": 65.7797,
+    "region": "qashqadaryo",
+    "phone": "+998751555567",
+    "rating": 4.5,
+    "specialties": ["Oncology", "Surgery", "Chemotherapy"],
+    "images": [
+      "https://images.unsplash.com/photo-1585842378054-ee2e52f94ba2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Specialized cancer treatment and research center.",
+    "isEmergency": 1
+  },
+  {
+    "id": "28",
+    "name": "Sirdaryo Family Medicine",
+    "address": "14 Family Health Street, Guliston, Uzbekistan",
+    "latitude": 40.4797,
+    "longitude": 68.7742,
+    "region": "sirdaryo",
+    "phone": "+998671666567",
+    "rating": 4.3,
+    "specialties": ["Family Medicine", "Pediatrics", "General Medicine"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "8:00 AM - 8:00 PM",
+    "description": "Comprehensive family healthcare services.",
+    "isEmergency": 0
+  },
+  {
+    "id": "29",
+    "name": "Surkhandarya Rehabilitation Center",
+    "address": "40 Recovery Street, Termez, Uzbekistan",
+    "latitude": 37.2142,
+    "longitude": 67.2683,
+    "region": "surxondaryo",
+    "phone": "+998761777567",
+    "rating": 4.6,
+    "specialties": ["Rehabilitation", "Physical Therapy", "Neurology"],
+    "images": [
+      "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "8:00 AM - 6:00 PM",
+    "description": "Comprehensive rehabilitation and physical therapy center.",
+    "isEmergency": 0
+  },
+  {
+    "id": "30",
+    "name": "Tashkent Region Maternity Hospital",
+    "address": "20 New Life Street, Chirchik, Uzbekistan",
+    "latitude": 41.4581,
+    "longitude": 69.5733,
+    "region": "toshkent_viloyati",
+    "phone": "+998711888567",
+    "rating": 4.5,
+    "specialties": ["Obstetrics", "Gynecology", "Neonatology"],
+    "images": [
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Modern maternity hospital serving Tashkent region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "31",
+    "name": "Khorezm Diagnostic Center",
+    "address": "35 Diagnosis Street, Urgench, Uzbekistan",
+    "latitude": 41.5403,
+    "longitude": 60.6233,
+    "region": "xorazm",
+    "phone": "+998621999567",
+    "rating": 4.4,
+    "specialties": ["Diagnostics", "Radiology", "Laboratory"],
+    "images": [
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "7:00 AM - 7:00 PM",
+    "description": "Advanced diagnostic and imaging center.",
+    "isEmergency": 0
+  },
+  {
+    "id": "32",
+    "name": "MedCity Private Hospital Tashkent",
+    "address": "50 Premium Care Avenue, Tashkent, Uzbekistan",
+    "latitude": 41.2758,
+    "longitude": 69.2453,
+    "region": "toshkent_shahri",
+    "phone": "+998712000567",
+    "rating": 4.8,
+    "specialties": ["Premium Care", "Surgery", "Cardiology", "Oncology"],
+    "images": [
+      "https://images.unsplash.com/photo-1538108149393-fbbd81895907?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Luxury private hospital with VIP medical services.",
+    "isEmergency": 1
   }
 ]

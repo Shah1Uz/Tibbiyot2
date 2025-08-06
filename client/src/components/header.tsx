@@ -19,12 +19,12 @@ export function Header() {
   };
 
   return (
-    <header className="bg-white dark:bg-dark-200 shadow-sm border-b border-gray-200 dark:border-gray-700 sticky top-0 z-40">
+    <header className="bg-card border-b border-border sticky top-0 z-40 shadow-sm backdrop-blur-sm transition-all duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center space-x-3">
             <Hospital className="text-primary text-2xl w-8 h-8" />
-            <h1 className="text-xl font-semibold text-gray-900 dark:text-white">
+            <h1 className="text-xl font-semibold text-foreground">
               {t('appTitle')}
             </h1>
           </div>
@@ -35,13 +35,13 @@ export function Header() {
               variant="outline"
               size="sm"
               onClick={openLanguageModal}
-              className="flex items-center space-x-2 bg-gray-100 dark:bg-dark-300 hover:bg-gray-200 dark:hover:bg-dark-200 border-gray-300 dark:border-gray-600"
+              className="flex items-center space-x-2 bg-muted hover:bg-muted/80 border-border"
             >
               <span className="text-sm">{languageFlags[language]}</span>
-              <span className="text-sm font-medium text-gray-700 dark:text-gray-300">
+              <span className="text-sm font-medium text-muted-foreground">
                 {languageCodes[language]}
               </span>
-              <Globe className="w-3 h-3 text-gray-500 dark:text-gray-400" />
+              <Globe className="w-3 h-3 text-muted-foreground" />
             </Button>
             
             {/* Dark Mode Toggle */}
@@ -49,7 +49,7 @@ export function Header() {
               variant="ghost"
               size="sm"
               onClick={toggleTheme}
-              className="relative inline-flex h-6 w-11 items-center rounded-full bg-gray-200 dark:bg-primary transition-colors duration-200"
+              className="relative inline-flex h-6 w-11 items-center rounded-full bg-input transition-colors duration-200"
             >
               <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform duration-200 ${isDark ? 'translate-x-6' : 'translate-x-1'}`}>
                 {isDark ? (

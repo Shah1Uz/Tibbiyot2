@@ -35,7 +35,20 @@ export const translations = {
     obstetrics: 'Obstetrics Department',
     internalMedicine: 'Internal Medicine',
     occupationalMedicine: 'Occupational Health',
-    icu: 'Intensive Care Unit'
+    icu: 'Intensive Care Unit',
+    ophthalmology: 'Ophthalmology',
+    gynecology: 'Gynecology',
+    neonatology: 'Neonatology',
+    physicalTherapy: 'Physical Therapy',
+    rehabilitation: 'Rehabilitation',
+    diagnostics: 'Diagnostics',
+    radiology: 'Radiology',
+    laboratory: 'Laboratory',
+    premiumCare: 'Premium Care',
+    traditionalMedicine: 'Traditional Medicine',
+    familyMedicine: 'Family Medicine',
+    chemotherapy: 'Chemotherapy',
+    cardiacSurgery: 'Cardiac Surgery'
   },
   ru: {
     appTitle: 'Система поиска больниц',
@@ -73,7 +86,20 @@ export const translations = {
     obstetrics: 'Акушерское отделение',
     internalMedicine: 'Терапевтическое отделение',
     occupationalMedicine: 'Профпатология',
-    icu: 'Отделение реанимации'
+    icu: 'Отделение реанимации',
+    ophthalmology: 'Офтальмология',
+    gynecology: 'Гинекология',
+    neonatology: 'Неонатология',
+    physicalTherapy: 'Физиотерапия',
+    rehabilitation: 'Реабилитация',
+    diagnostics: 'Диагностика',
+    radiology: 'Рентгенология',
+    laboratory: 'Лаборатория',
+    premiumCare: 'Премиум услуги',
+    traditionalMedicine: 'Традиционная медицина',
+    familyMedicine: 'Семейная медицина',
+    chemotherapy: 'Химиотерапия',
+    cardiacSurgery: 'Кардиохирургия'
   },
   uz: {
     appTitle: 'Kasalxona Qidirish Tizimi',
@@ -111,7 +137,20 @@ export const translations = {
     obstetrics: 'Akusherlik bo\'limi',
     internalMedicine: 'Ichki kasalliklar bo\'limi',
     occupationalMedicine: 'Kasbiy kasalliklar bo\'limi',
-    icu: 'Intensiv terapiya bo\'limi'
+    icu: 'Intensiv terapiya bo\'limi',
+    ophthalmology: 'Ko\'z kasalliklari bo\'limi',
+    gynecology: 'Ginekologiya bo\'limi',
+    neonatology: 'Neonatologiya bo\'limi',
+    physicalTherapy: 'Fizioterapiya bo\'limi',
+    rehabilitation: 'Reabilitatsiya bo\'limi',
+    diagnostics: 'Diagnostika bo\'limi',
+    radiology: 'Rentgenologiya bo\'limi',
+    laboratory: 'Laboratoriya bo\'limi',
+    premiumCare: 'Premium xizmatlar',
+    traditionalMedicine: 'An\'anaviy tibbiyot',
+    familyMedicine: 'Oilaviy tibbiyot',
+    chemotherapy: 'Kimyoterapiya bo\'limi',
+    cardiacSurgery: 'Yurak jarrohlik bo\'limi'
   }
 };
 
