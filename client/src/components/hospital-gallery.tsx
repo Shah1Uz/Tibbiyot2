@@ -1,4 +1,4 @@
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { useState } from "react";
@@ -36,6 +36,7 @@ export function HospitalGallery({ hospital, isOpen, onClose }: HospitalGalleryPr
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-4xl p-0 bg-black/90">
+        <DialogTitle className="sr-only">{hospital?.name} Gallery</DialogTitle>
         <div className="relative">
           {/* Close Button */}
           <Button

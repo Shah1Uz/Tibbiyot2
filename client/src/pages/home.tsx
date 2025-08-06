@@ -22,7 +22,7 @@ export default function Home() {
     retry: retryLocation,
   } = useGeolocation();
 
-  const [selectedRegion, setSelectedRegion] = useState("");
+  const [selectedRegion, setSelectedRegion] = useState("current");
   const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
   const [showGallery, setShowGallery] = useState(false);
   const [selectedHospital, setSelectedHospital] = useState<Hospital | null>(null);
@@ -36,8 +36,8 @@ export default function Home() {
   }, [isLanguageModalOpen, coordinates, locationError, requestLocation]);
 
   // Fetch hospitals based on region or location
-  const { data: hospitals = [], isLoading: hospitalsLoading } = useQuery({
-    queryKey: selectedRegion 
+  const { data: hospitals = [], isLoading: hospitalsLoading } = useQuery<Hospital[]>({
+    queryKey: selectedRegion && selectedRegion !== 'current'
       ? ['/api/hospitals/region', selectedRegion]
       : coordinates
       ? ['/api/hospitals/nearby', coordinates.latitude.toString(), coordinates.longitude.toString()]

@@ -36,7 +36,7 @@ export function ControlsPanel({
                 <SelectValue placeholder={t('currentLocationOption')} />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">{t('currentLocationOption')}</SelectItem>
+                <SelectItem value="current">{t('currentLocationOption')}</SelectItem>
                 {regions.map((region) => (
                   <SelectItem key={region.value} value={region.value}>
                     {region.label[language]}
@@ -52,10 +52,10 @@ export function ControlsPanel({
               onClick={() => onViewModeChange('list')}
               variant={viewMode === 'list' ? 'default' : 'ghost'}
               size="sm"
-              className={`flex items-center space-x-2 ${
+              className={`flex items-center space-x-2 transition-all duration-200 ${
                 viewMode === 'list'
-                  ? 'bg-white dark:bg-dark-200 text-primary shadow-sm'
-                  : 'text-gray-600 dark:text-gray-400'
+                  ? 'bg-white dark:bg-dark-200 text-primary shadow-sm hover:bg-gray-50 dark:hover:bg-dark-200'
+                  : 'text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-300'
               }`}
             >
               <List className="w-4 h-4" />
@@ -65,10 +65,10 @@ export function ControlsPanel({
               onClick={() => onViewModeChange('map')}
               variant={viewMode === 'map' ? 'default' : 'ghost'}
               size="sm"
-              className={`flex items-center space-x-2 ${
+              className={`flex items-center space-x-2 transition-all duration-200 ${
                 viewMode === 'map'
-                  ? 'bg-white dark:bg-dark-200 text-primary shadow-sm'
-                  : 'text-gray-600 dark:text-gray-400'
+                  ? 'bg-white dark:bg-dark-200 text-primary shadow-sm hover:bg-gray-50 dark:hover:bg-dark-200'
+                  : 'text-gray-600 dark:text-gray-400 hover:text-gray-800 dark:hover:text-gray-300'
               }`}
             >
               <Map className="w-4 h-4" />

@@ -1,4 +1,4 @@
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Globe, ArrowRight } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
@@ -20,6 +20,7 @@ export function LanguageModal() {
   return (
     <Dialog open={isLanguageModalOpen} onOpenChange={() => {}}>
       <DialogContent className="max-w-md mx-4 p-8 backdrop-blur-sm">
+        <DialogTitle className="sr-only">{t('chooseLanguage')}</DialogTitle>
         <div className="text-center mb-6">
           <Globe className="w-16 h-16 text-primary mx-auto mb-4" />
           <h2 className="text-2xl font-semibold text-gray-900 dark:text-white mb-2">
@@ -36,11 +37,11 @@ export function LanguageModal() {
               key={lang.code}
               onClick={() => handleLanguageSelect(lang.code)}
               variant="outline"
-              className="w-full flex items-center justify-between p-4 h-auto border-2 hover:border-primary hover:bg-blue-50 dark:hover:bg-dark-300 transition-all duration-200 group"
+              className="w-full flex items-center justify-between p-4 h-auto border-2 border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-200 hover:border-primary hover:bg-blue-50 dark:hover:bg-dark-300 text-gray-900 dark:text-white transition-all duration-200 group"
             >
               <div className="flex items-center space-x-3">
                 <span className="text-2xl">{lang.flag}</span>
-                <span className="font-medium">{lang.name}</span>
+                <span className="font-medium text-gray-900 dark:text-white">{lang.name}</span>
               </div>
               <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-primary transition-colors duration-200" />
             </Button>

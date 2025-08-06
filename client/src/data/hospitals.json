@@ -172,5 +172,107 @@
     "status": "Open 24/7",
     "description": "Specialized medical facility for mining industry workers.",
     "isEmergency": 1
+  },
+  {
+    "id": "11",
+    "name": "Jizzakh Regional Hospital",
+    "address": "5 Mustaqillik Street, Jizzakh, Uzbekistan",
+    "latitude": 40.1158,
+    "longitude": 67.8420,
+    "region": "jizzax",
+    "phone": "+998722345567",
+    "rating": 4.2,
+    "specialties": ["Emergency", "General Medicine", "Pediatrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Regional medical center serving Jizzakh province.",
+    "isEmergency": 1
+  },
+  {
+    "id": "12",
+    "name": "Kashkadarya Medical Center",
+    "address": "18 Karshi Street, Karshi, Uzbekistan",
+    "latitude": 38.8606,
+    "longitude": 65.7897,
+    "region": "qashqadaryo",
+    "phone": "+998752345567",
+    "rating": 4.3,
+    "specialties": ["Emergency", "Surgery", "Cardiology"],
+    "images": [
+      "https://images.unsplash.com/photo-1638202993928-7267aad84c31?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Advanced medical facility serving Kashkadarya region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "13",
+    "name": "Sirdaryo District Hospital",
+    "address": "22 Guliston Avenue, Guliston, Uzbekistan",
+    "latitude": 40.4897,
+    "longitude": 68.7842,
+    "region": "sirdaryo",
+    "phone": "+998672345567",
+    "rating": 4.1,
+    "specialties": ["Emergency", "Internal Medicine", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Primary healthcare facility for Sirdaryo region.",
+    "isEmergency": 1
+  },
+  {
+    "id": "14",
+    "name": "Surkhandarya Regional Medical Center",
+    "address": "30 Termez Street, Termez, Uzbekistan",
+    "latitude": 37.2242,
+    "longitude": 67.2783,
+    "region": "surxondaryo",
+    "phone": "+998762345567",
+    "rating": 4.4,
+    "specialties": ["Emergency", "Trauma", "Pediatrics"],
+    "images": [
+      "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Comprehensive medical services for southern Uzbekistan.",
+    "isEmergency": 1
+  },
+  {
+    "id": "15",
+    "name": "Tashkent Region Hospital",
+    "address": "15 Chirchik Street, Chirchik, Uzbekistan",
+    "latitude": 41.4681,
+    "longitude": 69.5833,
+    "region": "toshkent_viloyati",
+    "phone": "+998712445567",
+    "rating": 4.2,
+    "specialties": ["Emergency", "General Medicine", "Surgery"],
+    "images": [
+      "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Regional hospital serving Tashkent province areas.",
+    "isEmergency": 1
+  },
+  {
+    "id": "16",
+    "name": "Khorezm Medical Complex",
+    "address": "25 Urgench Avenue, Urgench, Uzbekistan",
+    "latitude": 41.5503,
+    "longitude": 60.6333,
+    "region": "xorazm",
+    "phone": "+998622445567",
+    "rating": 4.3,
+    "specialties": ["Emergency", "Oncology", "Neurology"],
+    "images": [
+      "https://images.unsplash.com/photo-1585842378054-ee2e52f94ba2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    ],
+    "status": "Open 24/7",
+    "description": "Modern medical complex serving Khorezm region.",
+    "isEmergency": 1
   }
 ]

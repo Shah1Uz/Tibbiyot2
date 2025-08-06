@@ -124,7 +124,10 @@ export function HospitalList({ hospitals, userLocation, onShowGallery }: Hospita
                 )}
                 
                 <div className="flex flex-wrap gap-3">
-                  <Button onClick={() => handleNavigate(hospital)} className="flex items-center space-x-2">
+                  <Button 
+                    onClick={() => handleNavigate(hospital)} 
+                    className="flex items-center space-x-2 bg-primary text-white hover:bg-blue-700 dark:bg-primary dark:text-white dark:hover:bg-blue-600"
+                  >
                     <Navigation className="w-4 h-4" />
                     <span>{t('navigateButton')}</span>
                   </Button>
@@ -133,7 +136,7 @@ export function HospitalList({ hospitals, userLocation, onShowGallery }: Hospita
                     <Button
                       variant="outline"
                       onClick={() => onShowGallery(hospital)}
-                      className="flex items-center space-x-2"
+                      className="flex items-center space-x-2 border-gray-300 dark:border-gray-600 hover:bg-gray-50 dark:hover:bg-dark-300"
                     >
                       <Images className="w-4 h-4" />
                       <span>{t('galleryButton')}</span>
@@ -144,7 +147,7 @@ export function HospitalList({ hospitals, userLocation, onShowGallery }: Hospita
                     <Button
                       variant="outline"
                       onClick={() => handleCall(hospital.phone!)}
-                      className="flex items-center space-x-2 bg-secondary text-white hover:bg-green-700"
+                      className="flex items-center space-x-2 bg-secondary text-white hover:bg-green-700 dark:bg-secondary dark:text-white dark:hover:bg-green-600 border-secondary"
                     >
                       <Phone className="w-4 h-4" />
                       <span>{t('callButton')}</span>
